@@ -1,12 +1,12 @@
 [Mehdi HZ](https://github.com/mehdihz2003)
 
-movies.js och tvSeries.js var originellt kod som fanns i main.js men flyttades till en seperat fil då det blev ganska mycket kod.
+movies.js and tvSeries.js were originally part of main.js but were moved to separate files because the code became quite extensive.  
 
-Filerna har inga nya metoder i sig men är ansvarig för att hämta contentContainer samt dom olika knappar och searchField från html filerna.
-Sen lägger den till eventListener() på dom.
+The files do not contain any new methods but are responsible for retrieving `contentContainer` as well as various buttons and the `searchField` from the HTML files.  
+Then, event listeners are added to them.  
 
-popularBtn.addEventListener() och topRatedBtn.addEventListener() anropar deras respektiva fetch metod och sedan körs displayMovies() eller displayTvSeries() beroende på om det är movies.js eller tvSeries.js.
+`popularBtn.addEventListener()` and `topRatedBtn.addEventListener()` call their respective fetch methods and then execute `displayMovies()` or `displayTvSeries()`, depending on whether it's `movies.js` or `tvSeries.js`.  
 
-searchField.addEventListener() fungerar lite annorlunda. Den lyssnar efter input och efter en input så startas en timer på 300ms. Om det har gått 300ms så kommer api call att köras. På så sätt så körs inte api call efter varje input, vilket hjälper minska antalet api calls.
+`searchField.addEventListener()` works a bit differently. It listens for input and starts a 300ms timer after an input is detected. If 300ms pass, an API call is made. This way, an API call is not triggered after every input, which helps reduce the number of API calls.  
 
-Resultatet är att vi kan söka up saker utan att behöva submitta något då den lyssnar efter input istället.
+The result is that we can search for things without needing to submit anything, as it listens for input instead.
