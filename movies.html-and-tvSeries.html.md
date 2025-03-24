@@ -14,4 +14,7 @@ For this page I have made sure to have a responsive div to which all the necessa
 Initially I made 4 column which  would adjust their position using media queries but later one of my team members suggested to delete the columns to make the appending easier.
 Therefore I only kept the class named “contentContainer” in styles.css which mostly focused on the Flex Wrap property for making sure the movie display adjusts to all screen sizes and remains responsive.
 
+I also added a modal so that the user can click on the image of each movie and enlarge it to better see the detail. 
+Later we decided to move the JavaScript part of the modal into it’s own module named modal.js instead of keeping it in a <script> tag in the html files like I had done from the beginning.
+
 For the logo I used an icon from: (https://icons8.com/icon/48946/movie-projector) and put in inside of an tag to link the logo to the homepage for a smoother user experience.
