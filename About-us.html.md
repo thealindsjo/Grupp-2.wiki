@@ -8,5 +8,5 @@ For styling, I wrote the CSS in aboutUs.css, focusing on readability and layout.
 
 The navigation menu includes a toggle menu feature for improved usability on smaller screens. In main.js, I added functionality that listens for a click on the menu icon (a hamburger icon). When clicked, it toggles the visibility of the menu by adding or removing the active class. This ensures a smooth experience for mobile users, allowing them to expand and collapse the menu as needed. Additionally, the script ensures the toggle functionality is only applied on pages where it is necessary by checking if the body.id is not set to index.
 
-I then created the footer section that is the same on all pages and includes copyright information and links to social media (Facebook, Twitter (X), and Instagram), ensuring users can connect with us easily.
+I then created the footer section that is the same on all pages and includes copyright information and links to social media (Facebook, Twitter (X), and Instagram).
 
