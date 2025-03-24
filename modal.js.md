@@ -2,6 +2,6 @@
 
 [Kimiya](https://github.com/Kimiya777)
 
-modal.js är kod som Kimiya skrev i html som jag sen flyttade över till en seperat javascript fil då jag ville undvika js i html.
+`modal.js` contains code that Kimiya originally wrote in the HTML file, but I moved it to a separate JavaScript file to keep JavaScript separate from HTML.  
 
-Den har metoden initModal() som skapar en modal, vilket gör så att när man trycker på bilderna i en viss container, så kommer bilden att fokuseras och förstoras.
+It includes the `initModal()` method, which creates a modal. This allows images within a specific container to be focused and enlarged when clicked.
