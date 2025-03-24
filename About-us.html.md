@@ -1,4 +1,4 @@
-[Thea L.](https://github.com/thealindsjo)
+[Thea](https://github.com/thealindsjo)
 
 First, I started with the About Us page by structuring the HTML to include a section containing information about our team, our mission, vision, and values. The content is placed inside a section with a class to maintain consistency with the theme of the website. Inside this section, a div holds the heading, paragraphs, and team member details.
 
