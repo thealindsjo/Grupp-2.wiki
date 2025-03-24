@@ -8,5 +8,10 @@ The footer includes **copyright information** and links to social media platform
 
 
 
+[Kimiya](https://github.com/Kimiya777)
+
+For this page I have made sure to have a responsive div to which all the necessary information from the movies will be appended to from the API we used.
+Initially I made 4 column which  would adjust their position using media queries but later one of my team members suggested to delete the columns to make the appending easier.
+Therefore I only kept the class named “contentContainer” in styles.css which mostly focused on the Flex Wrap property for making sure the movie display adjusts to all screen sizes and remains responsive.
 
 For the logo I used an icon from: (https://icons8.com/icon/48946/movie-projector) and put in inside of an tag to link the logo to the homepage for a smoother user experience.
