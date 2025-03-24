@@ -1,4 +1,4 @@
-[Azralii](https://github.com/)[Mehdi HZ](https://github.com/mehdihz2003)
+[Azralii](https://github.com/) [Mehdi HZ](https://github.com/mehdihz2003)
 
 movies.js and tvSeries.js were originally part of main.js but were moved to separate files because the code became quite extensive.  
 
