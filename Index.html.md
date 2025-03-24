@@ -9,4 +9,4 @@ Apart from that I looked at the rest of the css files and used the same color sc
 
 I also linked the three buttons to each subpage instead of having a hamburger menu on the homepage.
 
-For the logo I used… and put in inside of an <a> tag to link the logo to the homepage for  a smoother user experience.
+For the logo I used an icon from: (https://icons8.com/icon/48946/movie-projector) and put in inside of an <a> tag to link the logo to the homepage for  a smoother user experience.
