@@ -5,3 +5,8 @@ The navigation includes a **toggle menu** to improve usability, especially on sm
 The `top-section` contains a heading and a search field, allowing users to look up movies or TV series. Additionally, there are buttons for displaying **Top-Rated** and **Popular** movies or series. These buttons are styled to match the website’s theme and include a **hover effect** that changes the background color, providing visual feedback when interacted with. To ensure the layout remains responsive across devices, I used flexbox and media queries to adjust element sizes and positioning for smaller screens.
 
 The footer includes **copyright information** and links to social media platforms like Facebook, Twitter, and Instagram. To create a clean and responsive design, I used flexbox to align the social icons in a row. The links include a **hover effect** to indicate interactivity. The footer layout is flexible, ensuring it looks good on both large and small screens by automatically adjusting to different screen sizes.
+
+
+
+
+For the logo I used an icon from: (https://icons8.com/icon/48946/movie-projector) and put in inside of an tag to link the logo to the homepage for a smoother user experience.
