@@ -1,4 +1,7 @@
-# This file is responsible for displaying movies and TV series on the page.
+Azralii
+
+
+This file is responsible for displaying movies and TV series on the page.
 It uses initModal() from modal.js to open images in a modal when clicked.
 
 displayTvSeries(tvSeries, contentContainer)
