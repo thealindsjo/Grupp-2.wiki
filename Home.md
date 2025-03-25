@@ -1,4 +1,4 @@
-# TMDB Project Wiki - Group 2
+# TMDB Project Wiki - Gropp 2
 
 Welcome to the wiki for our TMDB project! This project is a web application that utilizes The Movie Database (TMDB) API to provide users with information about movies and TV series.
 
