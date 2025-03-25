@@ -8,8 +8,8 @@ To implement this I needed a few features,
 
 Functions
 1. Checks localStorage: when the page loads it checks if dark mode was previously enabled
-1. Applied stored preference: if dark mode was enabled it applies the `.dark mode class`
-1. Toggle dark mode button: clicking on the button adds/removes the `.dark mode class`
+1. Applied stored preference: if dark mode was enabled it applies the `.dark mode` class
+1. Toggle dark mode button: clicking on the button adds/removes the `.dark mode` class
 1. Transition: `darkmode.css` ensures a smooth visual change 
 
 
