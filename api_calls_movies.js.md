@@ -1,6 +1,6 @@
 [Mehdi HZ](https://github.com/mehdihz2003)
 
-api_calls_movies.js has all the api calls for fetching popular, top rated and searched up movies.
+`api_calls_movies.js` has all the api calls for fetching popular, top rated and searched up movies.
 
 fetchPopularMovies() {};
 Fetches most popular movies right now from TMDB api.
