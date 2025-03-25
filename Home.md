@@ -67,4 +67,4 @@ To run this project locally, follow these steps:
 ## API Token
 
 * The API token is stored in `modules/api_token.js`.
-* Replace the placeholder token with your own TMDB API token.![hg](https://cdn.discordapp.com/attachments/1351544191242731591/1351558710937391215/IMG_6900.jpg?ex=67e36263&is=67e210e3&hm=bbae5ea1c52f69fe93e949b4d901cee7c6f2027a11e975d1fa625ad1ad4ae5ff&)
+* Replace the placeholder token with your own TMDB API token.
